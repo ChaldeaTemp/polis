@@ -2,9 +2,11 @@
 
 Polis 让你在自己的 Windows 电脑上组建一家数字公司，和 AI 伙伴一起做项目。总裁助理帮你理清想法，项目总监拆分步骤、核对成果，组员负责具体工作。你决定哪些想法值得立项，哪些成果可以收下。
 
-**[下载 Windows x64 安装包](https://github.com/ChaldeaTemp/polis/releases/download/v0.1.0/Polis_0.1.0_x64-setup.exe)** · v0.1.0 试用版 · 45.59 MiB · [版本说明](https://github.com/ChaldeaTemp/polis/releases/tag/v0.1.0) · [SHA-256 校验文件](https://github.com/ChaldeaTemp/polis/releases/download/v0.1.0/SHA256SUMS.txt)
+**[下载 Windows x64 安装包](https://github.com/ChaldeaTemp/polis/releases/download/v0.1.1/Polis_0.1.1_x64-setup.exe)** · v0.1.1 试用版 · 46.06 MiB · [版本说明](https://github.com/ChaldeaTemp/polis/releases/tag/v0.1.1) · [SHA-256 校验文件](https://github.com/ChaldeaTemp/polis/releases/download/v0.1.1/SHA256SUMS.txt)
 
-当前安装包未做代码签名。使用 AI 功能需要自行配置模型和 API Key，模型服务商可能按用量收费。
+安装包带有 Polis 应用内更新签名，未做 Windows Authenticode 代码签名。使用 AI 功能需要自行配置模型和 API Key，模型服务商可能按用量收费。
+
+> **已经安装 0.1.0？** 请先从系统托盘退出旧版，备份数据，再手动安装一次 0.1.1。之后可在「偏好 → 应用更新」检查新版。
 
 ## Polis 能帮你做什么
 
@@ -36,10 +38,16 @@ Polis 让你在自己的 Windows 电脑上组建一家数字公司，和 AI 伙�
 3. 在「偏好 → 成果目录」选择存放文件的位置。回到计划的「岗位」表，点「委任伙伴」，然后选一个可以开始的步骤，点「交给伙伴」。
 4. 点开伙伴交回的文件，查看内容和总监的核对意见。材料不全可以点「再补」，确认可用后点「收下」。
 
-## 文件、隐私与升级
+## 如何更新
+
+从 0.1.1 起，Polis 启动后会向 GitHub 检查一次，此后每 24 小时检查一次，含试用版。你可以在「偏好 → 应用更新」关闭自动检查，或随时点「检查更新」。
+
+发现新版时，正门和总览会出现更新入口。点「下载并校验」后，Polis 会核对安装包的签名和版本。等工作完成并保存内容后，再确认「退出并安装」。选择「稍后再说」可以继续工作。安装完成后 Polis 会重新启动，开机自启的用户请留意系统托盘。
+
+## 文件、隐私与备份
 
 - **API Key 保存在 Windows 凭据管理器中**。使用云端模型时，对话内容会发送给所选服务商。若要让项目组员参考本机文件，请在「偏好 → 目录授权」中选择文件夹、关联项目。只有选择「允许」把内容发给云端模型，组员才能读取其中的文本。仅设置成果目录不会授予读取权限。
 - 当前版本的项目组员**只能在成果目录新建文本类文件**，不能修改已有文件、运行命令或上网搜索。请在使用成果前自行核对。
-- 升级前请先从系统托盘退出 Polis，**备份整个 `%LOCALAPPDATA%\com.polis.desktop` 目录和成果目录**，再安装新版。数据库升级前的自动备份不含头像、皮肤、插件和成果文件。
+- 手动升级前请先从系统托盘退出 Polis，**备份整个 `%LOCALAPPDATA%\com.polis.desktop` 目录和成果目录**，再安装新版。数据库升级前的自动备份不含头像、皮肤、插件和成果文件。
 
 找不到某个按钮时，可以在「随时问」里请总裁助理查阅随附的使用手册。其他版本见 [全部发布记录](https://github.com/ChaldeaTemp/polis/releases)。
