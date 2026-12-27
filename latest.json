@@ -1,14 +1,14 @@
 {
-  "version": "0.1.1",
-  "pub_date": "2026-12-26T16:56:39Z",
+  "version": "0.1.2",
+  "pub_date": "2026-12-27T08:17:57Z",
   "platforms": {
-    "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSM2p1clZMMHZBdVpENnFCNmlGaWtiMEI3clF0bldmbHUwOXd1Q2ExaDJtQkNic1A2dHJ6OHgrZTNYZ2F3V0prMnJPZ1J1c1hRYk9Qaml5bWdpUTFidU5wWWZTb0tsdncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA0MTk4CWZpbGU6UG9saXNfMC4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xClhqNmswSmlXWVZUQzM3S1FYK2YyZTdDWFpFRnhZNEI1Nk1nWHE1SnN5aGp0eHB0S3hoZHVVYVpvcGJWTUZMeE8vK2RNci9uaWJhZFF4TGNTQlFxYkF3PT0K",
-      "url": "https://github.com/ChaldeaTemp/polis/releases/download/v0.1.1/Polis_0.1.1_x64-setup.exe"
-    },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSM2p1clZMMHZBdVpENnFCNmlGaWtiMEI3clF0bldmbHUwOXd1Q2ExaDJtQkNic1A2dHJ6OHgrZTNYZ2F3V0prMnJPZ1J1c1hRYk9Qaml5bWdpUTFidU5wWWZTb0tsdncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA0MTk4CWZpbGU6UG9saXNfMC4xLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xClhqNmswSmlXWVZUQzM3S1FYK2YyZTdDWFpFRnhZNEI1Nk1nWHE1SnN5aGp0eHB0S3hoZHVVYVpvcGJWTUZMeE8vK2RNci9uaWJhZFF4TGNTQlFxYkF3PT0K",
-      "url": "https://github.com/ChaldeaTemp/polis/releases/download/v0.1.1/Polis_0.1.1_x64-setup.exe"
+      "url": "https://github.com/ChaldeaTemp/polis/releases/download/v0.1.2/Polis_0.1.2_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSM2p1clZMMHZBdVpMYk9oUm96TG9TaUlkcDJSdDhNeEFqZWJCRDB2N216b04yVGpGcDBPS0dkaHNKWVVxNU5YZ2t2NDNsQ2lBVlpBSW9heGM2K0htVExXc0djRFo2ZlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU5NDc3CWZpbGU6UG9saXNfMC4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yCnhsdmN4ajFFdC96TTl0VDdScm1mUXc3eG9NcUZVOThXUW8zaE9YOE9wUFlrV2FmVUpydzI2dGp0V0F0RVVUZ1c4TkZlcTZjSG9ycms0TVpEU2ZGMEJ3PT0K"
+    },
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/ChaldeaTemp/polis/releases/download/v0.1.2/Polis_0.1.2_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSM2p1clZMMHZBdVpMYk9oUm96TG9TaUlkcDJSdDhNeEFqZWJCRDB2N216b04yVGpGcDBPS0dkaHNKWVVxNU5YZ2t2NDNsQ2lBVlpBSW9heGM2K0htVExXc0djRFo2ZlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU5NDc3CWZpbGU6UG9saXNfMC4xLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4yCnhsdmN4ajFFdC96TTl0VDdScm1mUXc3eG9NcUZVOThXUW8zaE9YOE9wUFlrV2FmVUpydzI2dGp0V0F0RVVUZ1c4TkZlcTZjSG9ycms0TVpEU2ZGMEJ3PT0K"
     }
   }
 }

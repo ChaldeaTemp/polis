@@ -2,11 +2,11 @@
 
 Polis 让你在自己的 Windows 电脑上组建一家数字公司，和 AI 伙伴一起做项目。总裁助理帮你理清想法，项目总监拆分步骤、核对成果，组员负责具体工作。你决定哪些想法值得立项，哪些成果可以收下。
 
-**[下载 Windows x64 安装包](https://github.com/ChaldeaTemp/polis/releases/download/v0.1.1/Polis_0.1.1_x64-setup.exe)** · v0.1.1 试用版 · 46.06 MiB · [版本说明](https://github.com/ChaldeaTemp/polis/releases/tag/v0.1.1) · [SHA-256 校验文件](https://github.com/ChaldeaTemp/polis/releases/download/v0.1.1/SHA256SUMS.txt)
+**[下载 Windows x64 安装包](https://github.com/ChaldeaTemp/polis/releases/download/v0.1.2/Polis_0.1.2_x64-setup.exe)** · v0.1.2 试用版 · 46.08 MiB · [版本说明](https://github.com/ChaldeaTemp/polis/releases/tag/v0.1.2) · [SHA-256 校验文件](https://github.com/ChaldeaTemp/polis/releases/download/v0.1.2/SHA256SUMS.txt)
 
 安装包带有 Polis 应用内更新签名，未做 Windows Authenticode 代码签名。使用 AI 功能需要自行配置模型和 API Key，模型服务商可能按用量收费。
 
-> **已经安装 0.1.0？** 请先从系统托盘退出旧版，备份数据，再手动安装一次 0.1.1。之后可在「偏好 → 应用更新」检查新版。
+> **已经安装 0.1.0？** 请先从系统托盘退出旧版，备份数据，再手动安装一次 0.1.2。之后可在「偏好 → 应用更新」检查新版。
 
 ## Polis 能帮你做什么
 
@@ -39,6 +39,8 @@ Polis 让你在自己的 Windows 电脑上组建一家数字公司，和 AI 伙�
 4. 点开伙伴交回的文件，查看内容和总监的核对意见。材料不全可以点「再补」，确认可用后点「收下」。
 
 ## 如何更新
+
+**0.1.2 版**统一了桌面、任务栏和托盘的城门图标。若升级后任务栏仍显示旧图标，请等工作结束，从托盘退出，再通过桌面或开始菜单打开 Polis。
 
 从 0.1.1 起，Polis 启动后会向 GitHub 检查一次，此后每 24 小时检查一次，含试用版。你可以在「偏好 → 应用更新」关闭自动检查，或随时点「检查更新」。
 
